@@ -23,5 +23,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "CogniLink"
+rootProject.name = "CogisLink"
 include(":app")

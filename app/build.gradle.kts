@@ -18,11 +18,11 @@ if (localPropertiesFile.exists()) {
 val baseBackendUrl = localProperties.getProperty("BASE_BACKEND_URL") ?: "https://api.example.com"
 
 android {
-    namespace = "com.lucasdpm.cognilink"
+    namespace = "com.lucasdpm.cogislink"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.lucasdpm.cognilink"
+        applicationId = "com.lucasdpm.cogislink"
         minSdk = 26
         targetSdk = 37
         versionCode = 1

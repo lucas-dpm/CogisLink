@@ -1,12 +1,12 @@
-# 📱 CogniLink
+# 📱 CogisLink
 
-O **CogniLink** é um ecossistema de aprendizado inteligente projetado para maximizar a retenção de conhecimento através da integração de inteligência artificial, repetição espaçada e geolocalização.
+O **CogisLink** é um ecossistema de aprendizado inteligente projetado para maximizar a retenção de conhecimento através da integração de inteligência artificial, repetição espaçada e geolocalização.
 
 ---
 
 # 📖 Sobre o Projeto
 
-O aprendizado eficiente é um desafio constante na era da sobrecarga de informação. O CogniLink surge como uma solução robusta para estudantes e profissionais que buscam otimizar seu tempo de estudo.
+O aprendizado eficiente é um desafio constante na era da sobrecarga de informação. O CogisLink surge como uma solução robusta para estudantes e profissionais que buscam otimizar seu tempo de estudo.
 
 ### O Contexto e o Problema
 Muitos estudantes enfrentam a "curva do esquecimento" e a dificuldade em organizar materiais de estudo de forma produtiva. A criação manual de flashcards é trabalhosa, e a falta de contexto ou lembretes oportunos interrompe frequentemente a rotina de estudos.
@@ -43,7 +43,7 @@ O projeto utiliza **Clean Architecture** combinada com o padrão **MVVM (Model-V
 
 ### Estrutura de Pastas
 ```
-app/src/main/java/com/lucasdpm/cognilink/
+app/src/main/java/com/lucasdpm/cogislink/
 ├── data/               # Implementação de Repositórios, DAOs, Entidades e Serviços
 │   ├── database/       # Configuração do Room (Entities, DAOs, Database)
 │   ├── mappers/        # Conversores entre modelos de dados e domínio
@@ -61,7 +61,7 @@ app/src/main/java/com/lucasdpm/cognilink/
 │   ├── navigation/     # Configuração de rotas e NavGraph
 │   └── viewmodels/     # ViewModels e gerenciamento de estado (MVVM)
 ├── di/                 # Módulos de Injeção de Dependência (Koin)
-├── CogniLinkApplication.kt # Configuração da aplicação e Koin
+├── CogisLinkApplication.kt # Configuração da aplicação e Koin
 └── MainActivity.kt     # Atividade principal e Navegação
 ```
 
@@ -117,7 +117,7 @@ app/src/main/java/com/lucasdpm/cognilink/
 
 # 🗄 Banco de Dados
 
-O CogniLink utiliza o **Room Persistence Library** com a seguinte estratégia:
+O CogisLink utiliza o **Room Persistence Library** com a seguinte estratégia:
 - **Entidades Principais:** `User`, `Deck`, `Flashcard`, `StudyContext`.
 - **Relacionamentos:** Um Baralho possui N Flashcards; Um Usuário possui N Baralhos.
 - **Estatísticas:** Tabela de `FlashcardStats` para armazenar o histórico de respostas, facilidade (E-factor) e datas de próxima revisão, fundamentais para o SM-2.
@@ -148,19 +148,19 @@ A comunicação é feita via **Ktor Client** com as seguintes características:
 
 ### 1. Clonar o Repositório
 ```bash
-git clone https://github.com/lucas-dpm/CogniLink.git
-cd CogniLink
+git clone https://github.com/lucas-dpm/CogisLink.git
+cd CogisLink
 ```
 
 ### 2. Configurar o Firebase
 - Crie um projeto no [Firebase Console](https://console.firebase.google.com/).
-- Adicione um app Android com o package `com.lucasdpm.cognilink`.
+- Adicione um app Android com o package `com.lucasdpm.cogislink`.
 - Baixe o `google-services.json` e coloque na pasta `app/`.
 
 ### 3. Variáveis de Ambiente
 Crie um arquivo `local.properties` na raiz do projeto:
 ```properties
-BASE_BACKEND_URL=https://sua-api-cognilink.com
+BASE_BACKEND_URL=https://sua-api-cogislink.com
 MAPS_API_KEY=SUA_CHAVE_AQUI
 ```
 
